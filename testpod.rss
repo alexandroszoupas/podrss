@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Buon Compleanno Radio Appalla – Reloaded by Radio Appalla</title>
+    <link>https://www.spreaker.com/podcast/buon-compleanno-radio-appalla-reloaded-by-radio-appalla--6811643</link>
+    <description><![CDATA[ I programmi, e non solo, on demand di Radio Appalla ]]></description>
+    <language>it</language>
+    <itunes:author>ALEXANDROS ZOUPAS</itunes:author>
+    <itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/7dc02511c6993aff12d7a5ad46e9ead8.jpg"/>
+    <itunes:subtitle>I programmi, e non solo, on demand di Radio Appalla</itunes:subtitle>
+    <itunes:summary><![CDATA[ I programmi, e non solo, on demand di Radio Appalla ]]></itunes:summary>
+    <itunes:category text="Society & Culture" />
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+
+    <item>
+      <title>FEDERICO RIESI "Cafèderico's"</title>
+      <link>https://www.spreaker.com/episode/federico-riesi-cafederico-s--68828452</link>
+      <description><![CDATA[ Federico Riesi, la voce ufficiale di Radio Appalla insieme a Lady Janet, ci introduce a questa giornata di festa presentando gli ospiti e facendoci ascoltare le hit dance di oggi ]]></description>
+      <guid isPermaLink="false">https://reloaded.radioappalla.it/?post_type=podcast&amp;p=3852</guid>
+      <pubDate>Sun, 27 Oct 2024 07:00:57 +0000</pubDate>
+      <enclosure url="https://api.spreaker.com/download/episode/68828452/2024_10_23_ore08_federico_riesi.mp3" length="59653823" type="audio/mpeg"></enclosure>
+      <itunes:author>ALEXANDROS ZOUPAS</itunes:author>
+      <itunes:subtitle>Federico Riesi, la voce ufficiale di Radio Appalla insieme a Lady Janet, ci introduce a questa giornata di festa presentando gli ospiti e facendoci ascoltare le hit dance di oggi</itunes:subtitle>
+      <itunes:summary><![CDATA[ Federico Riesi, la voce ufficiale di Radio Appalla insieme a Lady Janet, ci introduce a questa giornata di festa presentando gli ospiti e facendoci ascoltare le hit dance di oggi ]]></itunes:summary>
+      <itunes:duration>01:01:07</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:image href="https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/8d8aee3362eec69056492560361d45b7.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <!-- Repeat item structure for remaining episodes, with duration fixed similarly -->
+
+  </channel>
+</rss>
